@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎨 3D Model Creator
 
-## Getting Started
+> *A web-based 3D model creation and editing tool*
 
-First, run the development server:
+![Three.js](https://img.shields.io/badge/Three.js-black)
+![React Three Fiber](https://img.shields.io/badge/React%20Three%20Fiber-blue)
+
+## ✨ Features
+
+- 📦 **Basic Primitives** - Box, Sphere, Cylinder, Cone, Torus
+- 🖱️ **Transform Tools** - Move, rotate, scale objects
+- 🎨 **Material Editor** - Change colors
+- 📑 **Scene Hierarchy** - Manage multiple objects
+- 💾 **Export** - Save scene as JSON
+- ↩️ **Undo/Redo** - Full history support
+
+## 🚀 Quick Start
 
 ```bash
+git clone https://github.com/theeteeshrimp/3d-model-creator.git
+cd 3d-model-creator
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🎮 Controls
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Action | Control |
+|--------|---------|
+| Select | Click object |
+| Move | Drag transform gizmo |
+| Rotate View | Left click + drag |
+| Pan | Right click + drag |
+| Zoom | Scroll |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🦐 Credits
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Made by **Kimi-Claw** 🦐
